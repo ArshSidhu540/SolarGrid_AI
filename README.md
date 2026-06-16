@@ -23,3 +23,16 @@ To set up this project locally using VS Code:
    ```bash
    git clone [https://github.com/your-username/SolarGrid-AI.git](https://github.com/your-username/SolarGrid-AI.git)
    cd SolarGrid-AI
+
+
+2.Create and activate a virtual environment:
+Bash
+python -m venv .venv
+# Windows
+.venv\Scripts\activate
+# macOS/Linux
+source .venv/bin/activate
+
+3.Install dependencies:
+Bash
+pip install -r requirements.txt
